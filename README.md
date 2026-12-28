@@ -13,6 +13,7 @@ Each file includes the approach, time/space complexity, and a small self-test.
 | Binary Search | Divide & conquer | O(log n) |
 | Merge Intervals | Sorting + sweep | O(n log n) |
 | BFS Shortest Path | Queue / graph | O(V + E) |
+| Longest Substring Without Repeating Characters | Sliding window | O(n) |
 
 ## Author
 Prakash S — final-year CSE (AI) @ SRMIST '27
