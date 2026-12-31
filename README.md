@@ -14,6 +14,7 @@ Each file includes the approach, time/space complexity, and a small self-test.
 | Merge Intervals | Sorting + sweep | O(n log n) |
 | BFS Shortest Path | Queue / graph | O(V + E) |
 | Longest Substring Without Repeating Characters | Sliding window | O(n) |
+| Coin Change | Dynamic programming (unbounded knapsack) | O(amount × coins) |
 
 ## Author
 Prakash S — final-year CSE (AI) @ SRMIST '27
